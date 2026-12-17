@@ -273,20 +273,20 @@
 
   <rect
     x="252"
-    y="191"
-    width="10"
-    height="4"
-    rx="3"
-    fill="#414868"
-  />
-
-  <rect
-    x="266"
     y="181"
     width="10"
     height="14"
     rx="3"
     fill="#bb9af7"
+  />
+
+  <rect
+    x="266"
+    y="191"
+    width="10"
+    height="4"
+    rx="3"
+    fill="#414868"
   />
 
   <rect
@@ -354,11 +354,11 @@
 
   <rect
     x="378"
-    y="191"
+    y="181"
     width="10"
-    height="4"
+    height="14"
     rx="3"
-    fill="#414868"
+    fill="#bb9af7"
   />
 
   <rect
@@ -372,15 +372,6 @@
 
   <rect
     x="406"
-    y="181"
-    width="10"
-    height="14"
-    rx="3"
-    fill="#bb9af7"
-  />
-
-  <rect
-    x="420"
     y="153"
     width="10"
     height="42"
@@ -389,12 +380,21 @@
   />
 
   <rect
-    x="434"
+    x="420"
     y="181"
     width="10"
     height="14"
     rx="3"
     fill="#bb9af7"
+  />
+
+  <rect
+    x="434"
+    y="191"
+    width="10"
+    height="4"
+    rx="3"
+    fill="#414868"
   />
 
 
@@ -405,7 +405,7 @@
     font-size="10"
     font-family="Segoe UI, Ubuntu, Sans-Serif"
   >
-    17 Nov 2026
+    18 Nov 2026
   </text>
 
   <text
@@ -416,7 +416,7 @@
     font-family="Segoe UI, Ubuntu, Sans-Serif"
     text-anchor="end"
   >
-    16 Dec 2026
+    17 Dec 2026
   </text>
 
 </svg>
