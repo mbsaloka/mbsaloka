@@ -46,7 +46,7 @@
     font-family="Segoe UI, Ubuntu, Sans-Serif"
     font-weight="700"
   >
-    4 days
+    0 days
   </text>
 
 
@@ -264,20 +264,20 @@
 
   <rect
     x="238"
-    y="191"
-    width="10"
-    height="4"
-    rx="3"
-    fill="#414868"
-  />
-
-  <rect
-    x="252"
     y="181"
     width="10"
     height="14"
     rx="3"
     fill="#bb9af7"
+  />
+
+  <rect
+    x="252"
+    y="191"
+    width="10"
+    height="4"
+    rx="3"
+    fill="#414868"
   />
 
   <rect
@@ -345,11 +345,11 @@
 
   <rect
     x="364"
-    y="191"
+    y="181"
     width="10"
-    height="4"
+    height="14"
     rx="3"
-    fill="#414868"
+    fill="#bb9af7"
   />
 
   <rect
@@ -363,15 +363,6 @@
 
   <rect
     x="392"
-    y="181"
-    width="10"
-    height="14"
-    rx="3"
-    fill="#bb9af7"
-  />
-
-  <rect
-    x="406"
     y="153"
     width="10"
     height="42"
@@ -380,12 +371,21 @@
   />
 
   <rect
-    x="420"
+    x="406"
     y="181"
     width="10"
     height="14"
     rx="3"
     fill="#bb9af7"
+  />
+
+  <rect
+    x="420"
+    y="191"
+    width="10"
+    height="4"
+    rx="3"
+    fill="#414868"
   />
 
   <rect
@@ -405,7 +405,7 @@
     font-size="10"
     font-family="Segoe UI, Ubuntu, Sans-Serif"
   >
-    18 Nov 2026
+    19 Nov 2026
   </text>
 
   <text
@@ -416,7 +416,7 @@
     font-family="Segoe UI, Ubuntu, Sans-Serif"
     text-anchor="end"
   >
-    17 Dec 2026
+    18 Dec 2026
   </text>
 
 </svg>
