@@ -46,7 +46,7 @@
     font-family="Segoe UI, Ubuntu, Sans-Serif"
     font-weight="700"
   >
-    0 days
+    1 days
   </text>
 
 
@@ -90,7 +90,7 @@
     font-family="Segoe UI, Ubuntu, Sans-Serif"
     font-weight="700"
   >
-    16 Dec 2026
+    18 Dec 2026
   </text>
 
 
@@ -112,7 +112,7 @@
     font-family="Segoe UI, Ubuntu, Sans-Serif"
     font-weight="700"
   >
-    1,997
+    1,999
   </text>
 
 
@@ -264,9 +264,9 @@
 
   <rect
     x="238"
-    y="181"
+    y="185"
     width="10"
-    height="14"
+    height="10"
     rx="3"
     fill="#bb9af7"
   />
@@ -345,18 +345,18 @@
 
   <rect
     x="364"
-    y="181"
+    y="185"
     width="10"
-    height="14"
+    height="10"
     rx="3"
     fill="#bb9af7"
   />
 
   <rect
     x="378"
-    y="181"
+    y="185"
     width="10"
-    height="14"
+    height="10"
     rx="3"
     fill="#bb9af7"
   />
@@ -372,9 +372,9 @@
 
   <rect
     x="406"
-    y="181"
+    y="185"
     width="10"
-    height="14"
+    height="10"
     rx="3"
     fill="#bb9af7"
   />
@@ -390,11 +390,11 @@
 
   <rect
     x="434"
-    y="191"
+    y="185"
     width="10"
-    height="4"
+    height="10"
     rx="3"
-    fill="#414868"
+    fill="#bb9af7"
   />
 
 
