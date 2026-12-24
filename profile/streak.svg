@@ -210,20 +210,20 @@
 
   <rect
     x="154"
-    y="191"
-    width="10"
-    height="4"
-    rx="3"
-    fill="#414868"
-  />
-
-  <rect
-    x="168"
     y="188"
     width="10"
     height="7"
     rx="3"
     fill="#bb9af7"
+  />
+
+  <rect
+    x="168"
+    y="191"
+    width="10"
+    height="4"
+    rx="3"
+    fill="#414868"
   />
 
   <rect
@@ -291,11 +291,11 @@
 
   <rect
     x="280"
-    y="191"
+    y="188"
     width="10"
-    height="4"
+    height="7"
     rx="3"
-    fill="#414868"
+    fill="#bb9af7"
   />
 
   <rect
@@ -309,15 +309,6 @@
 
   <rect
     x="308"
-    y="188"
-    width="10"
-    height="7"
-    rx="3"
-    fill="#bb9af7"
-  />
-
-  <rect
-    x="322"
     y="167"
     width="10"
     height="28"
@@ -326,7 +317,7 @@
   />
 
   <rect
-    x="336"
+    x="322"
     y="188"
     width="10"
     height="7"
@@ -335,7 +326,7 @@
   />
 
   <rect
-    x="350"
+    x="336"
     y="191"
     width="10"
     height="4"
@@ -344,7 +335,7 @@
   />
 
   <rect
-    x="364"
+    x="350"
     y="188"
     width="10"
     height="7"
@@ -353,12 +344,21 @@
   />
 
   <rect
-    x="378"
+    x="364"
     y="181"
     width="10"
     height="14"
     rx="3"
     fill="#bb9af7"
+  />
+
+  <rect
+    x="378"
+    y="191"
+    width="10"
+    height="4"
+    rx="3"
+    fill="#414868"
   />
 
   <rect
@@ -372,15 +372,6 @@
 
   <rect
     x="406"
-    y="191"
-    width="10"
-    height="4"
-    rx="3"
-    fill="#414868"
-  />
-
-  <rect
-    x="420"
     y="153"
     width="10"
     height="42"
@@ -389,12 +380,21 @@
   />
 
   <rect
-    x="434"
+    x="420"
     y="188"
     width="10"
     height="7"
     rx="3"
     fill="#bb9af7"
+  />
+
+  <rect
+    x="434"
+    y="191"
+    width="10"
+    height="4"
+    rx="3"
+    fill="#414868"
   />
 
 
@@ -405,7 +405,7 @@
     font-size="10"
     font-family="Segoe UI, Ubuntu, Sans-Serif"
   >
-    24 Nov 2026
+    25 Nov 2026
   </text>
 
   <text
@@ -416,7 +416,7 @@
     font-family="Segoe UI, Ubuntu, Sans-Serif"
     text-anchor="end"
   >
-    23 Dec 2026
+    24 Dec 2026
   </text>
 
 </svg>
